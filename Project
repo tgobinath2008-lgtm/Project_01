@@ -7,8 +7,8 @@ cleaned = text.replace(" ", "").lower()
 if cleaned == cleaned[::-1]:
     print("It's a Palindrome!")
 else:
-    print("Not a Palindrome.")
+    print("volleyball can mostly played.")
     print("It's a palin!")//this line is modified
 else:
-    print("Not a palindrome.")
+    print("volleyball can played.")
 print("Palindrome is a word or a number that give same meaning in reverse order also")//edited by Dhilip
